@@ -1,0 +1,301 @@
+student_id,education,python,java,html_css,javascript,sql,statistics,networking,linux,cybersecurity,cloud_computing,machine_learning,communication,problem_solving,interest,career
+STU001,B.Tech Computer Engineering,4,3,5,5,3,3,2,2,2,3,2,3,4,Web Development,Web Developer
+STU002,B.Tech Computer Engineering,1,3,3,5,2,2,2,2,2,2,3,4,4,Web Development,Web Developer
+STU003,B.Tech Computer Engineering,5,3,3,3,2,4,1,4,1,4,5,3,4,Artificial Intelligence,AI/ML Engineer
+STU004,B.Tech Computer Engineering,3,5,4,4,5,3,3,3,2,1,2,3,5,Software Development,Software Developer
+STU005,B.Tech Computer Engineering,2,3,1,1,3,4,2,3,2,4,3,3,3,Data,Data Scientist
+STU006,BCA,2,2,1,1,3,4,3,3,2,3,4,4,4,Cybersecurity,Data Scientist
+STU007,BCA,3,2,1,2,4,3,3,3,5,3,2,3,3,Artificial Intelligence,Cybersecurity Analyst
+STU008,B.Tech Computer Engineering,3,1,3,3,2,3,4,4,3,5,2,3,4,Web Development,Cloud Engineer
+STU009,B.Tech IT,4,2,2,3,5,4,2,4,1,3,3,4,4,Data,Data Scientist
+STU010,BCA,3,3,4,5,4,3,3,3,1,2,2,4,4,Software Development,Web Developer
+STU011,B.Tech IT,4,2,3,2,5,5,2,2,3,4,4,5,3,Data,Data Scientist
+STU012,BCA,2,2,3,2,4,2,4,3,4,4,2,5,5,Software Development,Cybersecurity Analyst
+STU013,B.Tech AI & Data Science,5,3,3,1,4,5,3,4,5,4,4,3,5,Software Development,AI/ML Engineer
+STU014,B.Tech AI & Data Science,4,1,2,3,4,5,1,3,4,1,5,2,4,Web Development,Data Scientist
+STU015,B.Tech Computer Engineering,2,2,2,3,2,3,3,5,4,3,2,3,3,Cybersecurity,Cybersecurity Analyst
+STU016,B.Tech IT,2,3,5,2,3,2,3,3,2,3,3,2,3,Software Development,Software Developer
+STU017,BCA,3,3,2,2,4,3,5,5,4,4,2,5,4,Artificial Intelligence,Cybersecurity Analyst
+STU018,B.Tech Computer Engineering,3,2,2,2,4,1,4,5,2,5,3,3,4,Software Development,Cloud Engineer
+STU019,B.Tech Computer Engineering,4,2,2,1,3,4,4,5,3,5,3,5,4,Cloud Computing,Cloud Engineer
+STU020,B.Tech IT,4,5,3,3,4,2,1,4,2,1,3,3,5,Software Development,Software Developer
+STU021,BCA,4,3,2,3,4,4,2,3,2,4,4,3,5,Data,AI/ML Engineer
+STU022,BCA,4,4,4,2,5,3,1,2,1,2,3,4,5,Software Development,Software Developer
+STU023,B.Tech Computer Engineering,5,3,3,3,3,4,2,2,3,3,5,4,3,Data,AI/ML Engineer
+STU024,BCA,1,3,5,4,3,2,3,4,2,3,3,4,3,Web Development,Web Developer
+STU025,B.Tech AI & Data Science,5,3,2,2,2,4,2,4,1,2,5,3,5,Software Development,AI/ML Engineer
+STU026,B.Tech IT,3,3,2,2,2,2,5,3,4,4,2,3,4,Cloud Computing,Cybersecurity Analyst
+STU027,B.Sc Computer Science,4,4,3,5,4,3,4,3,1,3,3,5,4,Web Development,Software Developer
+STU028,B.Sc IT,2,2,4,4,2,1,1,1,1,2,1,3,4,Web Development,Web Developer
+STU029,B.Tech IT,4,3,1,3,4,4,3,3,1,2,5,5,5,Data,Data Scientist
+STU030,B.Tech Computer Engineering,3,2,3,4,5,4,3,4,2,5,4,4,5,Artificial Intelligence,AI/ML Engineer
+STU031,B.Tech IT,4,3,2,3,4,2,4,3,3,4,2,3,4,Cloud Computing,Cloud Engineer
+STU032,B.Sc IT,2,3,4,5,4,3,3,4,1,3,3,4,4,Web Development,Web Developer
+STU033,B.Sc IT,1,4,3,2,4,1,5,2,4,5,2,5,3,Cloud Computing,Cloud Engineer
+STU034,B.Sc IT,3,3,2,2,4,2,4,5,4,2,1,5,4,Cloud Computing,Cybersecurity Analyst
+STU035,B.Tech IT,2,5,4,4,1,4,2,1,4,4,2,2,4,Artificial Intelligence,Web Developer
+STU036,B.Tech Computer Engineering,3,4,4,5,4,2,4,2,2,3,4,4,5,Web Development,Web Developer
+STU037,B.Sc IT,4,4,2,5,4,3,3,2,3,4,3,5,5,Cloud Computing,Software Developer
+STU038,B.Tech Computer Engineering,5,2,3,3,4,5,2,4,3,3,3,5,4,Data,Data Scientist
+STU039,B.Sc Computer Science,4,3,1,3,2,5,4,4,1,3,4,3,3,Artificial Intelligence,AI/ML Engineer
+STU040,B.Sc IT,5,2,2,3,5,4,1,3,3,4,5,5,4,Artificial Intelligence,AI/ML Engineer
+STU041,B.Tech IT,4,3,2,2,3,3,4,4,3,4,2,3,3,Cloud Computing,Cloud Engineer
+STU042,B.Tech Computer Engineering,5,2,5,1,3,5,4,3,3,4,4,3,4,Data,Data Scientist
+STU043,B.Tech AI & Data Science,5,1,2,3,4,4,3,3,3,3,4,3,4,Data,Data Scientist
+STU044,BCA,5,3,3,3,4,1,2,2,3,3,3,5,4,Web Development,Software Developer
+STU045,B.Sc IT,4,3,2,3,3,5,4,4,2,4,5,4,5,Artificial Intelligence,AI/ML Engineer
+STU046,BCA,3,3,1,2,3,4,5,5,4,5,3,3,5,Cybersecurity,Cybersecurity Analyst
+STU047,B.Sc Computer Science,4,1,3,2,4,3,4,5,3,4,2,3,5,Cybersecurity,Cloud Engineer
+STU048,B.Tech Computer Engineering,3,5,4,3,2,1,2,3,4,3,1,2,4,Software Development,Software Developer
+STU049,B.Tech Computer Engineering,3,4,4,1,3,3,4,3,5,3,3,3,5,Cybersecurity,Cybersecurity Analyst
+STU050,BCA,4,4,3,2,4,3,3,4,3,4,2,2,5,Cloud Computing,Cloud Engineer
+STU051,B.Sc Computer Science,5,3,3,2,5,4,2,2,1,1,4,4,4,Data,Data Scientist
+STU052,B.Tech IT,3,3,4,4,2,3,5,4,3,3,1,4,3,Web Development,Web Developer
+STU053,B.Tech IT,2,1,5,4,3,1,3,3,2,3,3,3,5,Software Development,Web Developer
+STU054,B.Tech AI & Data Science,5,3,3,2,4,4,2,1,3,4,3,4,5,Software Development,Data Scientist
+STU055,B.Sc IT,1,4,3,2,3,2,5,5,3,4,2,4,4,Cybersecurity,Cloud Engineer
+STU056,B.Tech Computer Engineering,5,3,5,3,3,2,2,4,2,2,2,3,4,Cybersecurity,Web Developer
+STU057,B.Sc Computer Science,3,4,5,5,4,2,1,3,2,3,2,3,4,Web Development,Web Developer
+STU058,B.Tech AI & Data Science,4,2,2,3,3,5,2,2,2,4,4,4,4,Data,AI/ML Engineer
+STU059,BCA,2,3,5,4,2,2,2,3,1,3,2,2,3,Web Development,Web Developer
+STU060,B.Tech IT,2,4,2,4,2,2,5,4,4,2,2,3,4,Cloud Computing,Cybersecurity Analyst
+STU061,B.Sc Computer Science,4,4,2,5,3,2,2,4,4,3,2,5,4,Web Development,Software Developer
+STU062,BCA,5,3,4,4,5,2,2,3,3,4,5,3,4,Software Development,Software Developer
+STU063,B.Tech IT,2,3,1,2,2,2,5,4,4,4,3,3,4,Cybersecurity,Cybersecurity Analyst
+STU064,B.Tech Computer Engineering,5,2,4,2,3,5,1,3,4,4,5,5,3,Artificial Intelligence,AI/ML Engineer
+STU065,BCA,4,1,2,3,5,4,1,3,2,1,3,3,5,Web Development,Data Scientist
+STU066,B.Tech Computer Engineering,3,2,3,4,3,3,4,3,5,3,3,4,3,Cloud Computing,Cloud Engineer
+STU067,B.Tech Computer Engineering,4,2,2,3,3,4,2,2,4,4,5,3,5,Data,AI/ML Engineer
+STU068,BCA,4,2,3,2,2,3,3,4,4,4,2,4,4,Cybersecurity,Cybersecurity Analyst
+STU069,B.Tech Computer Engineering,5,2,3,2,2,1,4,5,4,2,3,2,3,Cloud Computing,Cloud Engineer
+STU070,B.Sc IT,3,1,2,3,3,4,3,4,3,2,3,4,5,Cybersecurity,Cybersecurity Analyst
+STU071,BCA,3,3,4,4,4,2,4,1,2,3,3,4,4,Software Development,Software Developer
+STU072,B.Sc IT,4,3,2,2,2,3,4,5,4,4,2,3,4,Software Development,Cybersecurity Analyst
+STU073,B.Tech IT,2,2,5,4,4,1,4,2,4,2,2,4,3,Software Development,Web Developer
+STU074,B.Sc IT,3,2,1,3,3,2,5,3,4,3,2,4,5,Cybersecurity,Cybersecurity Analyst
+STU075,B.Sc IT,5,2,1,2,3,4,3,4,2,3,5,3,5,Artificial Intelligence,AI/ML Engineer
+STU076,B.Tech AI & Data Science,4,2,2,1,5,4,3,2,2,5,5,5,4,Cybersecurity,Data Scientist
+STU077,B.Sc Computer Science,5,4,2,3,3,5,2,4,1,3,3,4,4,Data,Data Scientist
+STU078,B.Sc IT,4,4,5,5,1,2,2,4,3,4,1,3,2,Cloud Computing,Web Developer
+STU079,B.Tech Computer Engineering,4,2,3,3,1,1,3,4,3,3,1,4,5,Cloud Computing,Cloud Engineer
+STU080,B.Tech IT,2,3,4,5,3,3,3,2,4,2,1,5,5,Cloud Computing,Web Developer
+STU081,B.Sc IT,2,2,1,2,2,1,4,3,5,2,2,3,4,Cybersecurity,Cybersecurity Analyst
+STU082,B.Tech Computer Engineering,5,2,1,2,4,4,3,2,1,4,5,3,5,Artificial Intelligence,AI/ML Engineer
+STU083,B.Tech IT,2,3,2,1,2,2,5,5,3,4,2,3,5,Cybersecurity,Cybersecurity Analyst
+STU084,B.Tech AI & Data Science,4,2,3,1,3,5,2,3,3,4,4,4,4,Artificial Intelligence,AI/ML Engineer
+STU085,BCA,4,5,1,2,4,2,4,3,2,3,2,3,4,Software Development,Software Developer
+STU086,B.Tech Computer Engineering,3,2,3,5,4,2,3,1,3,2,2,5,3,Software Development,Web Developer
+STU087,B.Tech Computer Engineering,2,1,5,5,3,3,4,4,1,4,1,5,4,Software Development,Web Developer
+STU088,B.Tech AI & Data Science,5,2,2,3,5,4,2,4,1,4,3,4,4,Artificial Intelligence,Data Scientist
+STU089,B.Tech IT,3,2,3,3,3,2,1,3,2,3,3,4,4,Data,Data Scientist
+STU090,B.Tech IT,3,2,2,3,4,3,5,5,3,3,3,3,5,Cloud Computing,Cloud Engineer
+STU091,B.Sc IT,4,3,2,1,2,2,3,1,2,3,2,4,4,Artificial Intelligence,Software Developer
+STU092,B.Tech Computer Engineering,4,1,2,4,3,4,3,3,4,1,2,3,4,Data,Data Scientist
+STU093,B.Tech Computer Engineering,5,2,2,1,4,3,2,4,3,4,4,4,3,Web Development,AI/ML Engineer
+STU094,B.Tech IT,3,4,4,1,3,4,2,4,3,3,5,4,4,Data,AI/ML Engineer
+STU095,B.Tech Computer Engineering,5,3,2,2,4,3,2,4,4,3,4,3,4,Data,Data Scientist
+STU096,B.Tech IT,2,3,4,4,4,1,4,3,1,3,2,5,5,Web Development,Web Developer
+STU097,B.Tech IT,3,2,3,4,3,3,4,4,3,5,3,3,4,Cloud Computing,Cloud Engineer
+STU098,B.Tech Computer Engineering,3,1,3,2,2,1,5,4,5,3,3,4,4,Cybersecurity,Cybersecurity Analyst
+STU099,B.Tech Computer Engineering,5,3,1,4,5,3,1,3,1,3,2,4,5,Data,Data Scientist
+STU100,B.Tech Computer Engineering,3,4,4,4,4,4,2,4,3,3,3,3,1,Software Development,Software Developer
+STU101,B.Tech AI & Data Science,4,4,2,2,3,2,4,5,3,2,3,3,4,Software Development,Software Developer
+STU102,BCA,3,4,4,4,2,4,3,4,3,3,5,3,3,Web Development,Software Developer
+STU103,B.Tech IT,3,2,3,3,3,2,4,5,3,3,2,4,5,Cloud Computing,Cloud Engineer
+STU104,B.Sc IT,3,4,4,3,4,4,1,3,2,2,3,3,3,Web Development,Web Developer
+STU105,B.Sc IT,2,3,2,2,4,4,4,4,3,4,2,2,4,Cybersecurity,Cloud Engineer
+STU106,BCA,1,1,4,5,3,2,2,2,2,2,1,3,4,Web Development,Web Developer
+STU107,BCA,4,3,3,3,2,2,4,5,4,4,2,4,3,Cloud Computing,Cloud Engineer
+STU108,B.Sc IT,3,3,1,2,3,2,4,4,4,4,1,3,4,Cybersecurity,Cybersecurity Analyst
+STU109,B.Tech Computer Engineering,5,3,4,3,3,4,3,4,1,5,1,4,4,Software Development,Software Developer
+STU110,B.Sc IT,4,2,4,5,1,2,3,1,3,3,1,2,3,Web Development,Web Developer
+STU111,B.Sc Computer Science,5,2,3,3,4,5,2,3,2,5,5,3,5,Software Development,AI/ML Engineer
+STU112,B.Tech IT,3,3,2,2,3,1,5,4,4,5,2,4,3,Cloud Computing,Cloud Engineer
+STU113,B.Tech AI & Data Science,4,3,3,2,4,3,3,4,1,3,3,3,4,Data,AI/ML Engineer
+STU114,B.Sc IT,4,3,3,1,3,3,5,4,4,3,3,4,5,Cybersecurity,Cybersecurity Analyst
+STU115,B.Tech Computer Engineering,4,4,3,1,3,3,2,4,3,4,4,1,5,Artificial Intelligence,AI/ML Engineer
+STU116,B.Tech AI & Data Science,5,2,3,2,5,5,2,2,3,2,4,2,5,Artificial Intelligence,AI/ML Engineer
+STU117,B.Sc Computer Science,5,2,2,2,5,1,3,5,5,3,1,1,4,Software Development,Cybersecurity Analyst
+STU118,B.Sc IT,2,3,2,1,3,4,5,4,3,5,3,4,2,Cloud Computing,Cloud Engineer
+STU119,B.Tech AI & Data Science,1,2,4,4,3,2,2,4,3,2,3,2,3,Software Development,Web Developer
+STU120,B.Tech IT,3,1,3,3,1,2,4,5,4,5,1,2,5,Data,Cybersecurity Analyst
+STU121,B.Tech Computer Engineering,2,1,3,1,5,2,5,5,3,5,4,4,3,Cloud Computing,Cloud Engineer
+STU122,B.Tech IT,3,2,2,4,3,1,4,3,2,3,2,5,5,Cloud Computing,Cloud Engineer
+STU123,B.Sc IT,3,2,5,5,4,2,4,2,2,5,1,4,4,Web Development,Web Developer
+STU124,B.Sc IT,4,3,1,2,5,5,2,3,2,4,3,5,3,Artificial Intelligence,Data Scientist
+STU125,B.Tech AI & Data Science,4,2,2,2,1,3,2,4,2,2,4,2,4,Data,Data Scientist
+STU126,B.Tech Computer Engineering,1,4,2,1,4,4,4,5,4,2,2,2,3,Cybersecurity,Cybersecurity Analyst
+STU127,B.Sc IT,5,1,1,2,2,1,4,5,4,4,3,3,3,Cybersecurity,Cloud Engineer
+STU128,B.Sc IT,4,4,1,1,5,5,3,3,2,3,4,5,4,Data,Data Scientist
+STU129,BCA,4,3,5,4,3,5,4,4,2,3,2,5,5,Software Development,Software Developer
+STU130,B.Tech IT,4,2,2,2,3,5,3,3,2,4,2,4,4,Data,Data Scientist
+STU131,B.Tech Computer Engineering,4,1,3,2,4,3,2,2,2,4,5,4,4,Data,Data Scientist
+STU132,B.Tech Computer Engineering,5,2,1,2,3,4,2,4,3,2,5,3,4,Artificial Intelligence,AI/ML Engineer
+STU133,B.Tech IT,3,5,2,4,4,3,2,3,3,2,1,3,5,Software Development,Software Developer
+STU134,B.Sc Computer Science,4,4,3,2,1,3,5,4,4,3,2,3,5,Cybersecurity,Cybersecurity Analyst
+STU135,B.Sc IT,2,3,5,3,4,3,4,2,3,2,3,4,2,Web Development,Web Developer
+STU136,B.Sc IT,1,3,5,3,2,3,2,2,2,3,2,4,4,Web Development,Web Developer
+STU137,B.Sc IT,2,3,2,3,1,2,4,2,5,3,1,2,3,Cybersecurity,Cybersecurity Analyst
+STU138,B.Tech AI & Data Science,4,1,4,2,3,2,1,4,2,1,4,4,5,Cloud Computing,AI/ML Engineer
+STU139,BCA,5,1,3,3,3,2,3,4,1,4,4,3,4,Artificial Intelligence,AI/ML Engineer
+STU140,B.Tech AI & Data Science,5,2,2,4,4,5,3,1,2,2,3,2,4,Data,Data Scientist
+STU141,B.Tech Computer Engineering,4,2,1,2,3,4,4,4,2,3,5,3,5,Software Development,AI/ML Engineer
+STU142,B.Tech IT,4,3,1,2,3,5,2,4,2,4,4,4,5,Data,Data Scientist
+STU143,B.Sc IT,2,3,4,5,3,1,4,3,3,3,2,5,4,Cloud Computing,Web Developer
+STU144,B.Tech AI & Data Science,5,1,1,2,3,3,1,2,3,2,2,4,4,Artificial Intelligence,Data Scientist
+STU145,B.Tech Computer Engineering,4,2,1,3,4,4,3,3,2,3,5,3,4,Data,Data Scientist
+STU146,B.Tech IT,5,3,1,3,3,2,4,4,2,5,1,3,5,Cybersecurity,Cloud Engineer
+STU147,B.Sc Computer Science,4,5,3,3,4,3,3,4,1,3,4,2,4,Software Development,Software Developer
+STU148,B.Tech IT,5,5,1,3,5,2,3,5,2,4,4,4,4,Software Development,Software Developer
+STU149,B.Tech IT,3,4,3,3,4,3,2,3,3,3,2,2,4,Software Development,Software Developer
+STU150,BCA,3,3,3,1,2,1,4,5,5,3,1,4,4,Cybersecurity,Cybersecurity Analyst
+STU151,B.Sc Computer Science,3,4,4,2,3,2,2,4,4,5,2,3,4,Software Development,Software Developer
+STU152,B.Sc IT,4,3,3,4,4,1,5,5,4,5,3,4,3,Cloud Computing,Cloud Engineer
+STU153,B.Tech AI & Data Science,4,2,2,3,4,4,4,4,2,2,3,5,4,Data,Data Scientist
+STU154,BCA,3,1,5,5,4,1,3,3,2,2,1,3,4,Data,Web Developer
+STU155,B.Tech AI & Data Science,4,1,3,3,3,5,2,3,2,4,3,3,4,Artificial Intelligence,AI/ML Engineer
+STU156,B.Tech IT,5,2,2,1,5,4,3,1,3,2,3,5,3,Data,Data Scientist
+STU157,B.Tech IT,4,2,1,1,3,2,5,3,3,5,2,5,4,Cybersecurity,Cloud Engineer
+STU158,B.Tech IT,3,2,2,1,5,5,3,4,3,4,4,4,5,Data,Data Scientist
+STU159,B.Sc IT,4,1,2,3,4,4,1,3,1,2,4,2,5,Data,Data Scientist
+STU160,B.Tech IT,5,2,2,3,5,5,2,5,1,3,5,2,5,Software Development,AI/ML Engineer
+STU161,B.Tech IT,3,2,5,5,4,4,3,3,3,2,2,4,5,Data,Web Developer
+STU162,B.Tech AI & Data Science,4,2,2,3,3,5,4,4,2,4,3,4,5,Artificial Intelligence,AI/ML Engineer
+STU163,B.Sc IT,2,3,4,3,5,1,5,5,4,5,3,4,3,Cybersecurity,Cloud Engineer
+STU164,B.Tech Computer Engineering,4,4,5,5,4,3,2,3,3,4,2,5,3,Software Development,Software Developer
+STU165,B.Tech AI & Data Science,4,2,2,2,4,5,3,4,2,4,3,3,4,Web Development,AI/ML Engineer
+STU166,BCA,4,3,3,4,3,3,2,3,4,4,1,4,3,Web Development,Software Developer
+STU167,B.Tech IT,5,3,3,4,3,3,4,5,5,4,2,5,4,Cloud Computing,Cloud Engineer
+STU168,B.Sc Computer Science,4,2,2,1,3,4,2,3,1,3,5,3,4,Data,Data Scientist
+STU169,B.Tech IT,5,1,2,3,2,5,2,3,3,1,5,3,4,Artificial Intelligence,AI/ML Engineer
+STU170,B.Sc Computer Science,3,3,5,4,4,1,3,2,2,4,3,4,5,Web Development,Web Developer
+STU171,B.Sc IT,4,2,2,3,3,3,4,5,4,3,3,3,4,Cybersecurity,Cybersecurity Analyst
+STU172,B.Sc Computer Science,3,5,3,2,4,3,4,3,3,5,3,3,5,Data,Cloud Engineer
+STU173,B.Tech Computer Engineering,3,3,4,3,4,4,3,1,2,3,5,4,4,Artificial Intelligence,Data Scientist
+STU174,B.Tech IT,4,1,2,3,3,4,5,4,5,3,3,5,5,Cybersecurity,Cybersecurity Analyst
+STU175,B.Tech IT,3,2,3,2,5,1,4,3,4,2,2,4,3,Software Development,Cybersecurity Analyst
+STU176,BCA,3,3,3,2,4,4,4,2,1,3,4,5,5,Data,Data Scientist
+STU177,B.Tech AI & Data Science,4,1,2,3,3,3,1,3,2,3,4,5,4,Data,Data Scientist
+STU178,B.Tech Computer Engineering,5,1,5,5,2,3,4,4,5,2,2,3,3,Artificial Intelligence,Cybersecurity Analyst
+STU179,B.Sc Computer Science,4,2,1,2,4,4,2,2,4,3,3,4,5,Data,Data Scientist
+STU180,B.Sc IT,5,2,2,3,4,2,3,3,5,3,3,3,3,Data,Cloud Engineer
+STU181,B.Tech IT,5,2,1,1,4,5,3,3,2,3,5,4,5,Data,AI/ML Engineer
+STU182,B.Sc Computer Science,3,1,3,3,5,2,3,3,2,5,3,3,3,Cloud Computing,Cloud Engineer
+STU183,BCA,4,1,3,1,5,5,2,4,1,2,5,4,4,Data,Data Scientist
+STU184,B.Sc IT,3,3,3,1,5,3,3,3,4,4,3,3,5,Cybersecurity,Cloud Engineer
+STU185,B.Tech Computer Engineering,4,4,2,1,3,4,4,3,2,4,4,3,5,Web Development,Software Developer
+STU186,B.Tech AI & Data Science,5,5,3,5,2,3,4,3,3,2,4,4,4,Cloud Computing,Software Developer
+STU187,B.Tech IT,3,1,2,3,3,1,3,5,4,3,1,3,4,Data,Cloud Engineer
+STU188,B.Tech Computer Engineering,4,2,5,4,4,3,4,3,3,4,2,4,2,Web Development,Web Developer
+STU189,BCA,2,1,3,3,5,3,4,4,4,4,2,3,4,Cybersecurity,Cybersecurity Analyst
+STU190,B.Sc Computer Science,3,1,3,2,4,5,3,3,2,3,3,4,4,Data,Data Scientist
+STU191,B.Tech Computer Engineering,3,5,3,3,5,3,5,4,2,4,4,3,5,Web Development,Software Developer
+STU192,B.Tech Computer Engineering,3,3,5,5,3,3,4,2,1,4,1,5,5,Web Development,Web Developer
+STU193,B.Tech Computer Engineering,3,5,2,4,3,2,3,5,3,3,4,3,3,Cybersecurity,Software Developer
+STU194,B.Sc IT,4,2,3,2,5,1,4,3,2,5,3,2,4,Cloud Computing,Cloud Engineer
+STU195,B.Tech IT,4,2,1,2,3,3,3,3,5,4,2,3,3,Cybersecurity,Cloud Engineer
+STU196,B.Tech AI & Data Science,3,4,3,3,4,4,3,5,2,4,2,3,4,Cloud Computing,Software Developer
+STU197,B.Tech IT,4,3,1,2,5,5,3,2,3,4,3,4,3,Cybersecurity,Data Scientist
+STU198,B.Tech Computer Engineering,5,1,5,3,5,2,4,2,3,4,4,5,5,Cloud Computing,Data Scientist
+STU199,B.Tech IT,5,4,3,2,3,4,2,3,2,3,4,3,3,Artificial Intelligence,AI/ML Engineer
+STU200,B.Tech IT,4,2,3,1,4,4,2,3,3,2,4,5,5,Artificial Intelligence,AI/ML Engineer
+STU201,B.Tech IT,4,3,4,1,3,3,5,4,3,5,2,4,4,Cloud Computing,Cloud Engineer
+STU202,B.Tech IT,3,1,5,5,2,2,4,2,2,2,3,3,4,Web Development,Web Developer
+STU203,B.Tech IT,4,2,2,1,2,2,3,5,4,3,1,3,3,Cybersecurity,Cybersecurity Analyst
+STU204,BCA,4,4,4,4,3,4,3,3,3,2,1,5,5,Cybersecurity,Software Developer
+STU205,BCA,2,3,2,3,4,3,4,3,3,4,3,4,5,Cloud Computing,Cloud Engineer
+STU206,B.Sc IT,2,1,2,2,2,3,4,3,5,3,3,3,5,Cybersecurity,Cybersecurity Analyst
+STU207,B.Tech IT,2,1,3,2,3,1,4,5,4,4,2,5,5,Cloud Computing,Cloud Engineer
+STU208,B.Tech IT,2,1,1,2,3,3,4,4,4,3,2,4,4,Cybersecurity,Cybersecurity Analyst
+STU209,BCA,3,3,3,5,4,2,2,2,3,3,2,4,5,Web Development,Web Developer
+STU210,B.Tech IT,4,2,2,3,4,2,5,4,5,2,2,5,2,Cloud Computing,Cloud Engineer
+STU211,B.Sc IT,5,1,2,2,3,2,5,5,4,4,2,5,5,Cybersecurity,Cybersecurity Analyst
+STU212,B.Sc Computer Science,4,3,2,3,4,1,3,1,3,5,1,1,4,Web Development,Software Developer
+STU213,B.Sc Computer Science,4,2,5,1,5,3,1,1,1,4,3,4,3,Data,Data Scientist
+STU214,B.Sc IT,1,3,3,3,4,3,4,3,5,2,3,4,4,Data,Cybersecurity Analyst
+STU215,B.Tech IT,3,2,3,4,4,3,3,3,3,2,5,4,5,Data,Data Scientist
+STU216,B.Tech Computer Engineering,3,2,3,2,2,2,4,3,3,5,2,3,3,Cloud Computing,Cloud Engineer
+STU217,B.Tech IT,5,1,5,3,2,4,5,3,3,4,4,5,5,Artificial Intelligence,AI/ML Engineer
+STU218,B.Sc IT,5,2,3,4,3,4,2,2,4,3,5,4,4,Artificial Intelligence,AI/ML Engineer
+STU219,B.Sc IT,4,1,3,3,3,2,5,4,4,3,2,3,4,Software Development,Cybersecurity Analyst
+STU220,B.Tech IT,3,1,3,3,3,3,4,4,5,2,2,4,4,Cybersecurity,Cybersecurity Analyst
+STU221,B.Tech AI & Data Science,4,3,4,2,3,5,2,3,1,4,4,2,5,Artificial Intelligence,AI/ML Engineer
+STU222,B.Tech Computer Engineering,2,2,2,2,4,3,5,4,5,3,2,4,4,Cybersecurity,Cybersecurity Analyst
+STU223,B.Tech Computer Engineering,3,3,5,5,4,3,4,5,2,3,3,4,5,Software Development,Software Developer
+STU224,B.Tech AI & Data Science,5,1,2,1,3,4,2,4,1,2,5,4,4,Artificial Intelligence,AI/ML Engineer
+STU225,B.Sc Computer Science,3,1,3,1,3,2,5,5,3,2,2,3,3,Cybersecurity,Cybersecurity Analyst
+STU226,B.Tech IT,2,4,3,3,4,2,2,2,1,5,2,3,2,Web Development,Web Developer
+STU227,B.Tech IT,5,1,2,2,5,4,4,3,2,4,5,4,4,Artificial Intelligence,AI/ML Engineer
+STU228,B.Tech Computer Engineering,3,4,5,3,4,1,2,3,3,4,2,2,4,Web Development,Web Developer
+STU229,BCA,4,4,4,3,5,3,2,4,1,2,2,3,5,Software Development,Software Developer
+STU230,B.Sc Computer Science,3,4,1,1,5,5,2,3,5,4,5,5,5,Artificial Intelligence,AI/ML Engineer
+STU231,BCA,2,4,5,3,4,4,3,2,4,1,3,4,4,Data,Software Developer
+STU232,B.Tech IT,5,1,3,2,4,4,4,5,1,2,4,2,4,Data,Data Scientist
+STU233,B.Sc Computer Science,4,4,3,4,5,2,4,2,2,4,3,4,5,Software Development,Software Developer
+STU234,B.Tech Computer Engineering,3,2,1,1,3,2,4,5,4,4,2,3,4,Cybersecurity,Cybersecurity Analyst
+STU235,B.Tech AI & Data Science,1,3,3,2,4,2,4,5,5,2,3,4,2,Cloud Computing,Cybersecurity Analyst
+STU236,BCA,4,2,4,4,3,3,4,4,3,3,3,4,3,Software Development,Web Developer
+STU237,B.Sc IT,5,4,3,4,4,2,2,4,2,5,4,4,3,Cloud Computing,Cloud Engineer
+STU238,B.Sc IT,3,2,2,3,3,2,5,5,4,3,2,4,4,Cybersecurity,Cybersecurity Analyst
+STU239,B.Tech AI & Data Science,3,3,3,2,3,4,4,5,3,4,2,4,5,Software Development,Cloud Engineer
+STU240,B.Tech IT,3,3,3,3,4,1,3,2,3,3,4,3,5,Software Development,Software Developer
+STU241,B.Sc Computer Science,3,3,2,3,4,4,4,4,3,3,5,3,4,Artificial Intelligence,AI/ML Engineer
+STU242,B.Sc IT,4,4,3,4,1,2,4,2,4,4,2,4,3,Cybersecurity,Cybersecurity Analyst
+STU243,B.Tech Computer Engineering,5,4,2,2,2,3,3,3,2,3,4,3,5,Cybersecurity,AI/ML Engineer
+STU244,B.Tech IT,4,3,2,1,3,3,4,5,5,4,2,3,4,Cloud Computing,Cloud Engineer
+STU245,BCA,4,3,2,2,2,2,4,4,3,4,3,4,5,Data,Cybersecurity Analyst
+STU246,B.Sc IT,4,4,4,3,5,4,2,3,2,3,1,2,5,Software Development,Software Developer
+STU247,B.Sc Computer Science,4,1,4,1,3,2,4,3,3,5,2,4,2,Cybersecurity,Cloud Engineer
+STU248,B.Sc Computer Science,4,5,1,2,4,5,3,2,2,3,4,3,4,Software Development,Data Scientist
+STU249,B.Tech Computer Engineering,3,5,2,1,3,3,3,1,3,4,3,5,4,Software Development,Software Developer
+STU250,BCA,1,3,5,5,4,2,2,1,3,1,3,3,3,Web Development,Web Developer
+STU251,B.Tech IT,5,3,2,1,5,1,4,2,1,3,5,4,4,Web Development,AI/ML Engineer
+STU252,B.Tech IT,4,3,4,4,2,3,3,4,3,1,1,4,3,Software Development,Web Developer
+STU253,B.Tech IT,3,3,3,4,3,2,3,2,2,4,2,2,3,Software Development,Software Developer
+STU254,B.Sc IT,4,1,2,1,3,5,4,3,2,4,4,4,5,Artificial Intelligence,AI/ML Engineer
+STU255,B.Tech AI & Data Science,5,3,2,3,4,3,1,4,2,3,4,3,5,Artificial Intelligence,AI/ML Engineer
+STU256,B.Sc Computer Science,3,3,2,3,5,2,5,4,4,2,2,3,2,Cybersecurity,Cybersecurity Analyst
+STU257,B.Tech Computer Engineering,3,4,3,3,4,2,3,2,2,3,3,3,4,Software Development,Software Developer
+STU258,B.Sc IT,2,1,2,2,4,4,3,3,4,4,3,4,3,Cloud Computing,Cybersecurity Analyst
+STU259,B.Tech IT,5,2,4,2,4,4,1,3,1,4,4,5,4,Cloud Computing,Data Scientist
+STU260,B.Sc IT,4,5,1,1,5,2,4,5,3,4,3,4,3,Cloud Computing,Cloud Engineer
+STU261,B.Tech IT,5,1,3,2,5,5,2,2,3,3,5,4,4,Data,Data Scientist
+STU262,B.Sc Computer Science,3,4,2,2,3,3,5,4,5,4,3,4,3,Cybersecurity,Cybersecurity Analyst
+STU263,B.Sc IT,2,2,4,4,4,1,2,2,3,3,2,4,4,Web Development,Web Developer
+STU264,B.Sc IT,5,1,5,4,3,1,3,3,1,2,2,4,3,Software Development,Web Developer
+STU265,B.Sc IT,2,2,5,5,4,2,3,4,2,4,4,4,3,Cybersecurity,Web Developer
+STU266,BCA,1,2,1,3,3,3,4,3,3,5,1,4,3,Data,Cloud Engineer
+STU267,B.Sc IT,4,4,3,3,4,3,2,4,2,4,4,4,3,Cloud Computing,Software Developer
+STU268,B.Tech AI & Data Science,5,5,3,1,1,5,2,3,3,2,4,3,5,Software Development,AI/ML Engineer
+STU269,BCA,4,5,5,4,5,4,3,4,3,4,3,3,3,Software Development,Software Developer
+STU270,BCA,4,3,3,4,4,4,2,3,3,4,4,2,4,Artificial Intelligence,AI/ML Engineer
+STU271,BCA,3,3,2,3,3,1,4,4,3,3,1,4,4,Cloud Computing,Cloud Engineer
+STU272,B.Sc IT,4,5,3,3,3,4,2,3,3,3,3,3,5,Artificial Intelligence,Software Developer
+STU273,B.Tech Computer Engineering,4,3,5,4,3,1,2,2,2,2,3,4,3,Web Development,Web Developer
+STU274,B.Tech IT,4,5,1,3,3,2,5,4,3,3,3,2,4,Cloud Computing,Cloud Engineer
+STU275,B.Sc Computer Science,5,3,1,2,3,4,2,3,4,4,2,4,4,Data,Data Scientist
+STU276,B.Sc Computer Science,5,4,2,4,3,5,1,4,2,4,4,4,5,Software Development,AI/ML Engineer
+STU277,B.Tech IT,4,4,3,4,3,3,4,3,2,2,3,3,4,Web Development,Software Developer
+STU278,B.Tech Computer Engineering,4,4,3,2,3,2,3,3,3,4,5,2,4,Software Development,Software Developer
+STU279,BCA,3,4,4,5,4,3,1,3,3,3,2,5,5,Web Development,Software Developer
+STU280,BCA,4,4,1,2,2,2,3,4,5,4,2,1,5,Cybersecurity,Cybersecurity Analyst
+STU281,BCA,3,2,3,3,3,2,5,4,4,3,3,4,2,Cloud Computing,Cybersecurity Analyst
+STU282,B.Sc Computer Science,4,1,3,5,3,3,2,3,3,4,4,3,4,Data,Data Scientist
+STU283,B.Tech IT,4,5,4,3,3,4,2,3,2,3,3,4,4,Data,Software Developer
+STU284,B.Tech IT,3,2,3,4,3,2,3,2,3,2,2,3,4,Software Development,Web Developer
+STU285,B.Tech IT,2,3,3,4,3,2,4,3,2,2,2,4,3,Software Development,Web Developer
+STU286,B.Tech AI & Data Science,2,1,4,5,5,3,5,1,2,1,1,2,3,Web Development,Web Developer
+STU287,B.Tech AI & Data Science,1,4,5,4,4,4,3,2,3,5,3,5,5,Web Development,Web Developer
+STU288,B.Sc Computer Science,4,3,3,3,3,3,4,5,4,3,2,4,3,Web Development,Cybersecurity Analyst
+STU289,B.Sc IT,4,2,3,1,3,2,5,5,4,5,3,4,4,Cloud Computing,Cloud Engineer
+STU290,BCA,5,2,3,4,1,4,2,5,2,5,3,4,4,Artificial Intelligence,AI/ML Engineer
+STU291,B.Sc IT,2,4,5,3,3,4,5,5,3,3,4,4,3,Cloud Computing,Cloud Engineer
+STU292,BCA,4,2,1,2,5,2,3,4,3,5,2,3,3,Cloud Computing,Cloud Engineer
+STU293,B.Tech AI & Data Science,4,2,1,1,3,4,2,5,3,4,4,4,5,Data,AI/ML Engineer
+STU294,B.Sc IT,3,3,4,2,5,4,2,2,3,4,4,5,4,Data,Data Scientist
+STU295,B.Tech IT,3,2,3,4,3,3,4,3,3,2,3,2,5,Web Development,Web Developer
+STU296,B.Tech IT,5,2,3,3,3,4,3,3,3,4,5,4,3,Artificial Intelligence,AI/ML Engineer
+STU297,B.Sc IT,3,1,4,5,2,1,4,2,3,1,1,4,3,Web Development,Web Developer
+STU298,B.Sc IT,3,2,4,4,4,2,3,2,4,3,3,3,3,Web Development,Web Developer
+STU299,B.Tech AI & Data Science,5,4,4,3,5,3,3,4,3,3,1,4,4,Software Development,Software Developer
+STU300,B.Tech Computer Engineering,5,3,4,2,2,3,3,3,3,5,5,3,4,Software Development,Software Developer
